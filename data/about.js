@@ -28,7 +28,7 @@ const ABOUT_DATA = {
             role: "XR Developer",
             description: [
                 "NoGhost is a London-based immersive content studio creating VR, MR, and interactive experiences.",
-                "I have shipped 6+ production-ready VR/MR applications in Unity and Unreal Engine across Meta Quest, Apple Vision Pro, and mobile platforms, collaborating with organisations including Epic Games, Aardman, City of Bradford, Meta, PwC, and Felix & Paul Studios."
+                "I have shipped 8+ production-ready VR/MR applications in Unity and Unreal Engine across Meta Quest, Apple Vision Pro, and mobile platforms, collaborating with organisations including Epic Games, Aardman, City of Bradford, Meta, PwC, and Felix & Paul Studios."
             ],
             projects: [
                 {
@@ -68,10 +68,10 @@ const ABOUT_DATA = {
             logo: "img/KArts.png",
             logoUrl: "http://kartsat.com/en/",
             period: "Oct 2024 - Aug 2025",
-            role: "Lead Developer, Rapid Prototyper",
+            role: "Sole Developer, Rapid Prototyper",
             description: [
                 "ATLab is an art and technology research lab exploring new forms of immersive storytelling.",
-                "I led AI + spatial storytelling R&D, integrating OpenAI, ElevenLabs, and gaze tracking to create personalised real-time narratives. I developed 8pm and the Cat, a thirteen-minute AI-driven VR film selected for Venice Immersive 2025 and BFI London Film Festival Expanded 2025."
+                "I led AI + spatial storytelling R&D, integrating OpenAI, ElevenLabs, and gaze tracking to create personalised real-time narratives. I developed 8pm and the Cat, a fourteen-minute AI-driven VR film selected for Venice Immersive 2025 and BFI London Film Festival Expanded 2025."
             ],
             projects: [
                 {
@@ -91,8 +91,8 @@ const ABOUT_DATA = {
             period: "Apr 2022 - Jan 2025",
             role: "Lead Developer, Researcher",
             description: [
-                "A collaborative research project between Goldsmiths, University of London and LASALLE College of the Arts, Singapore, extending my master's thesis at Goldsmiths.",
-                "I designed, built, and validated a VR public speaking application aimed at reducing foreign language anxiety. The project was tested with 40+ participants, received ACEID conference presentation recognition, was published in Frontiers in Virtual Reality, and presented at IEEE VR 2023."
+                "A collaborative research project between Goldsmiths, University of London and LASALLE College of the Arts, Singapore, which continued after my MSc at Goldsmiths as a funded research collaboration.",
+                "I designed, built, and validated a VR public speaking application aimed at reducing foreign language anxiety. The project was tested with 35 participants across three studies, published in Frontiers in Virtual Reality, and presented at IEEE VR 2023 and ACEID 2024."
             ],
             projects: [
                 {
@@ -239,7 +239,7 @@ const ABOUT_DATA = {
             detailUrl: "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2025.1519409/full"
         },
         {
-            title: "ACEID Conference Presentation",
+            title: "ACEID 2024 Conference Proceedings",
             year: "2024",
             detail: "Harnessing Virtual Reality: Tackling Foreign Language Anxiety and Elevating Public Speaking Skills",
             detailUrl: "https://www.researchgate.net/publication/381300345_Harnessing_Virtual_Reality_Tackling_Foreign_Language_Anxiety_and_Elevating_Public_Speaking_Skills"
