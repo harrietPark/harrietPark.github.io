@@ -214,7 +214,7 @@ const ABOUT_DATA = {
             links: [
                 {
                     label: "2024 Metaverse Developer Contest ↗",
-                    url: "https://www.metaversedev.kr/contest-award/projects/75fa530f-fe0f-4475-ab63-e5018cd02548"
+                    url: "https://www.metaversedev.kr/contest-award/2024/awards"
                 }
             ]
         },
